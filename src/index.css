@@ -24,3 +24,14 @@
     --breakpoint-lg: 64rem;
     --breakpoint-xl: 82rem;
 }
+
+a, span, i {
+  display: inline-block;
+}
+.outline-text {
+  line-height: 100%;
+  letter-spacing: -0.055em;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 1px #484848;
+  color: transparent;
+}

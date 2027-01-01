@@ -1,10 +1,10 @@
 import React from 'react'
 
-const Button = ({children,className}) => {
+const Button = ({Tagname="button" ,children,className, ...props}) => {
   return (
     <>
     
-    <button className={`${className}    py-5 px-12 rounded-[10px]`}>{children}</button>
+    <Tagname className={`${className} py-5 px-12 rounded-[10px]`} {...props}>{children}</Tagname>
     
     </>
   )
